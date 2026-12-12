@@ -1,0 +1,311 @@
+{
+ "version": 1,
+ "profiles": [
+  {
+   "id": "6e3edbf2-31f4-4a6e-902e-1b7006661848",
+   "name": "Giọng Huế",
+   "description": null,
+   "language": "vi",
+   "gender": null,
+   "voice_type": "cloned",
+   "default_engine": "drama3_remote",
+   "samples": [
+    {
+     "id": "2f1bc43f-6c27-4b23-ac7c-f04dee06e28c",
+     "rel_path": "profiles/6e3edbf2-31f4-4a6e-902e-1b7006661848/2f1bc43f-6c27-4b23-ac7c-f04dee06e28c.wav",
+     "reference_text": "Từ bộ tối ưu hóa với các cấu hình định dạng instag pro một sáu giúp tăng tốc độ suy luận trên các dòng gpu phổ thông mà không làm suy giảm đáng kể độ chính xác của phụ đề.",
+     "size": 467564,
+     "sha256": "fb7dea600356dbf53c19c4b08ff4ef1486d632136e818e3200a804658dc880c9"
+    }
+   ]
+  },
+  {
+   "id": "2f96917e-f1dd-4e1a-9a50-ca4f4db4e616",
+   "name": "giọng post cast",
+   "description": null,
+   "language": "vi",
+   "gender": null,
+   "voice_type": "cloned",
+   "default_engine": "omnivoice_onnx",
+   "samples": [
+    {
+     "id": "c14d51bc-3cdb-42f0-910d-96b44a9d47af",
+     "rel_path": "profiles/2f96917e-f1dd-4e1a-9a50-ca4f4db4e616/c14d51bc-3cdb-42f0-910d-96b44a9d47af.wav",
+     "reference_text": "Liệu mình đã khóa cửa cẩn thận chưa nhỉ anh vội vàng lục tìm trong chiếc túi xách màu nâu sẫm thứ luôn đồng hành cùng anh suốt những chuyến công tác dài ngày.",
+     "size": 392684,
+     "sha256": "63e7ae42fa7862aede3748d5300c1e96f9eae0a7d800f4ce0800aaa89211ac43"
+    }
+   ]
+  },
+  {
+   "id": "6e0be105-02da-44b9-b549-598e25d5ae14",
+   "name": "giọng kể chuyện 2",
+   "description": "",
+   "language": "vi",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": "omnivoice_onnx",
+   "samples": [
+    {
+     "id": "55c3975e-fc10-4f17-b80b-b9b17fcec8d9",
+     "rel_path": "profiles/6e0be105-02da-44b9-b549-598e25d5ae14/55c3975e-fc10-4f17-b80b-b9b17fcec8d9.wav",
+     "reference_text": "Tôi thấy thoải mái vừa đi tôi vừa suy nghĩ mông lung đến nhà tôi thấy có mấy bác hàng xóm đang nói chuyện với ba tôi ở nhà trước tôi vội vã chào mọi người con chào ba chào các bác con mới về bác hai gật đầu rồi bảo hôm nay mới chịu về đấy à bác tưởng mày về từ hôm qua",
+     "size": 434924,
+     "sha256": "d4356542d231a07b7b17418b4fc5c1c0245b756bb00b4b9aaf20bf59b270ffe3"
+    }
+   ]
+  },
+  {
+   "id": "749bb25e-eeec-4bb5-b0ec-7a408dc94748",
+   "name": "kể chuyện 1",
+   "description": "",
+   "language": "vi",
+   "gender": "male",
+   "voice_type": "cloned",
+   "default_engine": "omnivoice_onnx",
+   "samples": [
+    {
+     "id": "697ffbe8-8346-4062-9334-317570630081",
+     "rel_path": "profiles/749bb25e-eeec-4bb5-b0ec-7a408dc94748/697ffbe8-8346-4062-9334-317570630081.wav",
+     "reference_text": "Một người trong nhóm quyết định gõ vào cửa sổ nhưng ngay lập tức một chàng chửi rủa từ một nơi không rõ nguồn gốc vang lên liên hồi khiến họ không còn lựa chọn nào khác ngoài việc tiếp tục bước đi",
+     "size": 487434,
+     "sha256": "68a77e3b40b3866d9cfa4e731d6adb4d9d052667e3d2095c0c2d5d8addbaa942"
+    }
+   ]
+  },
+  {
+   "id": "23b1b167-76fb-48f5-8a52-fe19335bc5c5",
+   "name": "My VN",
+   "description": "",
+   "language": "vi",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": "omnivoice_onnx",
+   "samples": [
+    {
+     "id": "9324da1a-38e0-47c7-82a0-fe96dc06740a",
+     "rel_path": "profiles/23b1b167-76fb-48f5-8a52-fe19335bc5c5/9324da1a-38e0-47c7-82a0-fe96dc06740a.wav",
+     "reference_text": "Mình cực kỳ ưng ý với chiếc áo này chắc phải coi tình dày dặn thấm hút mồ hôi tốt chứ không bị mỏng dính đâu phôm áo mặc lên rất chuẩn giống hệt hình mẫu đường may tỉ mỉ không có chỉ thừa với mức giá này thì thực sự quá chất lượng sẽ tiếp tục ủng hộ shop",
+     "size": 504000,
+     "sha256": "aa13466b9bf4862648dc4b4f98b42d78cf418dad0cef79a8bd0c83a64f4e8b35"
+    }
+   ]
+  },
+  {
+   "id": "4e9481ca-d7d9-4450-88ad-1ded66da25da",
+   "name": "Tin Tức",
+   "description": "",
+   "language": "vi",
+   "gender": "male",
+   "voice_type": "cloned",
+   "default_engine": "omnivoice_onnx",
+   "samples": [
+    {
+     "id": "e46cf396-33ec-4d73-bb9a-f67f414f89ad",
+     "rel_path": "profiles/4e9481ca-d7d9-4450-88ad-1ded66da25da/e46cf396-33ec-4d73-bb9a-f67f414f89ad.wav",
+     "reference_text": "Ông luôn kiên định niềm tin vào đảng nhà nước và pháp luật nhưng không thừa nhận tội danh như bản án đã tuyên nên không được hưởng các chế độ giảm án hay tha tù",
+     "size": 405642,
+     "sha256": "4a123f0dad46a9b0711fa4e32ab086d3cc29f2676c5c2fa743bb57c967a350ea"
+    }
+   ]
+  },
+  {
+   "id": "6980268e-52ff-4c69-babc-63cba1da0357",
+   "name": "sora",
+   "description": "",
+   "language": "ko",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": "omnivoice_onnx",
+   "samples": [
+    {
+     "id": "6b8cbe6c-ae30-4a67-a9ae-23beaf1e767b",
+     "rel_path": "profiles/6980268e-52ff-4c69-babc-63cba1da0357/6b8cbe6c-ae30-4a67-a9ae-23beaf1e767b.wav",
+     "reference_text": "당신의 하루가 더 선명해지는 순간, 새로운 가능성은 언제나 가까이에 있습니다. 지금 이 목소리와 함께 작은 변화를 시작해 보세요.",
+     "size": 530434,
+     "sha256": "95e1df86b22f34717c27e833fcdc278f2a1adf92a242d81f15e92a4ee2994026"
+    }
+   ]
+  },
+  {
+   "id": "0406a2a1-559a-4349-a2ac-6c9756e7e31e",
+   "name": "hanquoc",
+   "description": "",
+   "language": "ko",
+   "gender": "male",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "43b0a128-ff9d-4fe4-8523-38828d944be9",
+     "rel_path": "profiles/0406a2a1-559a-4349-a2ac-6c9756e7e31e/43b0a128-ff9d-4fe4-8523-38828d944be9.wav",
+     "reference_text": "1979년 3월 5일이었습니다. 베트남 북부의 소도시 랑선이 함락됐습니다. 중국 인민 해방구는 환호성을 질렀습니다. 베이징은 승리를 확신했습니다. 랑선 넘어오는 한호이까지 이어지는 완만한 평야가 펼쳐집니다. 중국군 지휘부는 선언했습니다. 한호이로 가는 문이 열렸다고. 그런데 그 선언으로부터 불과 몇 시간 뒤였습니다. 전격적인 철수명령이 내려왔습니다. 왜였을까요?",
+     "size": 1304330,
+     "sha256": "56cb8808602a060d9761519c76bd8800c85c778813a7d576324d12f35837f44e"
+    }
+   ]
+  },
+  {
+   "id": "96ba060d-bc8a-414c-9b3c-a6cbf98576b7",
+   "name": "alieycja",
+   "description": "",
+   "language": "en",
+   "gender": "male",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "3dfc61e5-4eef-4357-ab45-1c347060ff39",
+     "rel_path": "profiles/96ba060d-bc8a-414c-9b3c-a6cbf98576b7/3dfc61e5-4eef-4357-ab45-1c347060ff39.wav",
+     "reference_text": "I don't need your gold, darling. I only need your undivided attention.",
+     "size": 278404,
+     "sha256": "f496a2a753900da9a3b63cf62937e7681d137616cdb4d81935e872ef8e607c61"
+    }
+   ]
+  },
+  {
+   "id": "537b944b-23fc-4b7a-aa6a-2d87fee95398",
+   "name": "A Bảo",
+   "description": "Giọng nam tiếng Trung tự nhiên",
+   "language": "zh",
+   "gender": "male",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "c02656de-6b85-4d24-aa46-1106f8b8171f",
+     "rel_path": "profiles/537b944b-23fc-4b7a-aa6a-2d87fee95398/c02656de-6b85-4d24-aa46-1106f8b8171f.wav",
+     "reference_text": "說你咱北京的考驗那可真是外交理嫩四則金黃一口咬下去滿嘴流油",
+     "size": 376748,
+     "sha256": "569c7e964629dad25d597d80c51015b350ce66d519071fd70ada8332d7a4c4d1"
+    }
+   ]
+  },
+  {
+   "id": "e32f7bdf-3ecf-4005-968a-3a62beba5a6f",
+   "name": "Hiểu Đồng",
+   "description": "Giọng nữ tiếng Trung tự nhiên",
+   "language": "zh",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "564d6193-b52c-4d5a-854d-83d8bce850b1",
+     "rel_path": "profiles/e32f7bdf-3ecf-4005-968a-3a62beba5a6f/564d6193-b52c-4d5a-854d-83d8bce850b1.wav",
+     "reference_text": "其目工採納了白理系的意見大規模正在從琴國的獨成到近國的獨成數一路兩路向近國大規模運量",
+     "size": 538832,
+     "sha256": "ebfa24703d7283c8fee0a678ba88d3490e153310d6565c61cc0fc9fd3c2a430b"
+    }
+   ]
+  },
+  {
+   "id": "d8cf6f23-815e-43b2-9ae8-8d8ec2f885fb",
+   "name": "Mỹ Kỳ",
+   "description": "Giọng nữ tiếng Trung tự nhiên",
+   "language": "zh",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "5c72ba61-34c1-457d-8926-bbf8b26ce5bf",
+     "rel_path": "profiles/d8cf6f23-815e-43b2-9ae8-8d8ec2f885fb/5c72ba61-34c1-457d-8926-bbf8b26ce5bf.wav",
+     "reference_text": "大家好呀 今天跟你们分享一下我的日常护夫小习惯其实护夫不需要太复杂 清潔湖水最重要我每天避作的就是这两户记得选队适合自己的产品坚持使用才会看到效果",
+     "size": 693440,
+     "sha256": "031116702d4cad5d256d4e7fd5e873d5fcb10e9f5b37f9fa5708a554793c9cfa"
+    }
+   ]
+  },
+  {
+   "id": "45251bcf-3fd8-4ce9-8824-0c9598bbc110",
+   "name": "Nhược Hy",
+   "description": "Giọng nữ tiếng Trung tự nhiên",
+   "language": "zh",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "533ad735-bded-494f-b28c-eb47cef2419f",
+     "rel_path": "profiles/45251bcf-3fd8-4ce9-8824-0c9598bbc110/533ad735-bded-494f-b28c-eb47cef2419f.wav",
+     "reference_text": "台灣有許多隱藏百的小吃店他們可能不企業但食物去十分美味下次不妨多留意身邊這樣的小店吧",
+     "size": 395180,
+     "sha256": "e485b7c741d57d1fa4ab3c8a48021030e42e4a50e2b1e5bbd297c9b7bb315b49"
+    }
+   ]
+  },
+  {
+   "id": "fc6dc939-34b5-4965-ad14-b25fcba4b9ff",
+   "name": "Thiên Hoa",
+   "description": "Giọng đọc tiếng Trung truyền cảm",
+   "language": "zh",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "31787e2c-c075-492b-bcbb-0bf122853a2b",
+     "rel_path": "profiles/fc6dc939-34b5-4965-ad14-b25fcba4b9ff/31787e2c-c075-492b-bcbb-0bf122853a2b.wav",
+     "reference_text": "對,最就是我萬人情養的太一真人!",
+     "size": 324524,
+     "sha256": "ff1c72b0e37bc1cc962e77cd46716af8ec4b9c11bdcc61dd609e186b1b22697b"
+    }
+   ]
+  },
+  {
+   "id": "95041256-92b3-415f-beb7-bb85681c1669",
+   "name": "Tiểu Vũ",
+   "description": "Giọng nữ tiếng Trung tự nhiên",
+   "language": "zh",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "cd116394-733d-42ef-9697-4d15f1a9f6ab",
+     "rel_path": "profiles/95041256-92b3-415f-beb7-bb85681c1669/cd116394-733d-42ef-9697-4d15f1a9f6ab.wav",
+     "reference_text": "不管怎么样我和他们还是要感谢边尔卡金的元首不然以后再见我们也成了董事了",
+     "size": 379246,
+     "sha256": "2e9fa14af9db624357e33af4941dfcb043018f5211e4a5af7fd336b60b3c1744"
+    }
+   ]
+  },
+  {
+   "id": "2dadccb2-ce11-40db-8d95-e10d54cafd27",
+   "name": "Tử Kỳ",
+   "description": "Giọng nam tiếng Trung tự nhiên",
+   "language": "zh",
+   "gender": "male",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "34484691-c8d9-4782-8d5f-872918a0f32d",
+     "rel_path": "profiles/2dadccb2-ce11-40db-8d95-e10d54cafd27/34484691-c8d9-4782-8d5f-872918a0f32d.wav",
+     "reference_text": "今天已经解术了不用再回想也不需要计划明天呼吸自然的变青你可以安心休息了有人替你守着这一刻",
+     "size": 837164,
+     "sha256": "dc4df21c3d5fb871536b2dca01089afd0a6ddf48ce4381b5fe5cd57e0edacd7c"
+    }
+   ]
+  },
+  {
+   "id": "d3e16bdb-a59b-49e8-beab-f3acaa62de1d",
+   "name": "Sakura",
+   "description": "Giọng nữ tiếng Nhật tự nhiên",
+   "language": "ja",
+   "gender": "female",
+   "voice_type": "cloned",
+   "default_engine": null,
+   "samples": [
+    {
+     "id": "6eb1f5cf-8df1-4722-bdeb-f2c66d319a0b",
+     "rel_path": "profiles/d3e16bdb-a59b-49e8-beab-f3acaa62de1d/6eb1f5cf-8df1-4722-bdeb-f2c66d319a0b.wav",
+     "reference_text": "すでに他のメンバーは空いましてよ",
+     "size": 123886,
+     "sha256": "ae1e0b45101026227fcc387c778db9d16975d4f0dca8aa466e54ecbc1a8c2035"
+    }
+   ]
+  }
+ ]
+}
