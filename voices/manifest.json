@@ -2,24 +2,6 @@
  "version": 1,
  "profiles": [
   {
-   "id": "6e3edbf2-31f4-4a6e-902e-1b7006661848",
-   "name": "Giọng Huế",
-   "description": null,
-   "language": "vi",
-   "gender": null,
-   "voice_type": "cloned",
-   "default_engine": "drama3_remote",
-   "samples": [
-    {
-     "id": "2f1bc43f-6c27-4b23-ac7c-f04dee06e28c",
-     "rel_path": "profiles/6e3edbf2-31f4-4a6e-902e-1b7006661848/2f1bc43f-6c27-4b23-ac7c-f04dee06e28c.wav",
-     "reference_text": "Từ bộ tối ưu hóa với các cấu hình định dạng instag pro một sáu giúp tăng tốc độ suy luận trên các dòng gpu phổ thông mà không làm suy giảm đáng kể độ chính xác của phụ đề.",
-     "size": 467564,
-     "sha256": "fb7dea600356dbf53c19c4b08ff4ef1486d632136e818e3200a804658dc880c9"
-    }
-   ]
-  },
-  {
    "id": "2f96917e-f1dd-4e1a-9a50-ca4f4db4e616",
    "name": "giọng post cast",
    "description": null,
